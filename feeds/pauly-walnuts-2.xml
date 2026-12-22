@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PaulyWalnuts 2</title>
+    <link>https://www.youtube.com/channel/UCsrYxWtKFy8xTPxKxKkNrwg</link>
+    <atom:link href="https://4ydb89c9dn-sir.github.io/cass-podcast/feeds/pauly-walnuts-2.xml" rel="self" type="application/rss+xml"/>
+    <description>Read a book before watching 
+main channel @thepaulywalnut</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 17 Dec 2026 03:46:28 +0000</lastBuildDate>
+    <itunes:author>PaulyWalnuts 2</itunes:author>
+    <itunes:summary>Read a book before watching 
+main channel @thepaulywalnut</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:owner><itunes:name>Cass</itunes:name></itunes:owner>
+    <itunes:image href="https://4ydb89c9dn-sir.github.io/cass-podcast/art/pauly-walnuts-2.jpg"/>
+    <itunes:category text="Society &amp; Culture"/>
+    <image><url>https://4ydb89c9dn-sir.github.io/cass-podcast/art/pauly-walnuts-2.jpg</url><title>PaulyWalnuts 2</title><link>https://www.youtube.com/channel/UCsrYxWtKFy8xTPxKxKkNrwg</link></image>
+    <item>
+      <title>PaulyWalnuts 2 – Dec 4, 2026</title>
+      <guid isPermaLink="false">k7tYZgeonsE</guid>
+      <link>https://www.youtube.com/watch?v=k7tYZgeonsE</link>
+      <pubDate>Fri, 04 Dec 2026 16:04:49 +0000</pubDate>
+      <description>Original video: https://www.youtube.com/watch?v=k7tYZgeonsE</description>
+      <content:encoded>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=k7tYZgeonsE&quot;&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://4ydb89c9dn-sir.github.io/cass-podcast/episodes/pauly-walnuts-2/k7tYZgeonsE.mp3" length="12386264" type="audio/mpeg"/>
+      <itunes:duration>0:22:18</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/k7tYZgeonsE/hqdefault.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
