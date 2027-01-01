@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>MKBHD</title>
+    <link>https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ</link>
+    <atom:link href="https://4ydb89c9dn-sir.github.io/cass-podcast/feeds/mkbhd.xml" rel="self" type="application/rss+xml"/>
+    <description>MKBHD: Quality Tech Videos | YouTuber | Geek | Consumer Electronics | Tech Head | Internet Personality!
+
+business@MKBHD.com
+
+NYC</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 31 Dec 2026 05:20:02 +0000</lastBuildDate>
+    <itunes:author>Marques Brownlee</itunes:author>
+    <itunes:summary>MKBHD: Quality Tech Videos | YouTuber | Geek | Consumer Electronics | Tech Head | Internet Personality!
+
+business@MKBHD.com
+
+NYC</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:owner><itunes:name>YouTube Audio</itunes:name></itunes:owner>
+    <itunes:image href="https://4ydb89c9dn-sir.github.io/cass-podcast/art/mkbhd.jpg"/>
+    <itunes:category text="Society &amp; Culture"/>
+    <image><url>https://4ydb89c9dn-sir.github.io/cass-podcast/art/mkbhd.jpg</url><title>MKBHD</title><link>https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ</link></image>
+    <item>
+      <title>OnePlus 16 Review But I Respect Your Time</title>
+      <guid isPermaLink="false">UuPoIBXOttw</guid>
+      <link>https://www.youtube.com/watch?v=UuPoIBXOttw</link>
+      <pubDate>Wed, 23 Dec 2026 21:05:39 +0000</pubDate>
+      <description>I imported the OnePlus 16. Just to see something.
+
+Imported thanks to help from dbrand.
+
+MKBHD Merch: http://shop.MKBHD.com
+
+Playlist of MKBHD Intro music: https://goo.gl/B3AWV5
+
+~
+http://twitter.com/MKBHD
+http://instagram.com/MKBHD
+http://facebook.com/MKBHD
+
+Original video: https://www.youtube.com/watch?v=UuPoIBXOttw</description>
+      <content:encoded>&lt;p&gt;I imported the OnePlus 16. Just to see something.&lt;br/&gt;&lt;br/&gt;Imported thanks to help from dbrand.&lt;br/&gt;&lt;br/&gt;MKBHD Merch: http://shop.MKBHD.com&lt;br/&gt;&lt;br/&gt;Playlist of MKBHD Intro music: https://goo.gl/B3AWV5&lt;br/&gt;&lt;br/&gt;~&lt;br/&gt;http://twitter.com/MKBHD&lt;br/&gt;http://instagram.com/MKBHD&lt;br/&gt;http://facebook.com/MKBHD&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=UuPoIBXOttw&quot;&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://4ydb89c9dn-sir.github.io/cass-podcast/episodes/mkbhd/UuPoIBXOttw.mp3" length="5580164" type="audio/mpeg"/>
+      <itunes:duration>0:07:46</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/UuPoIBXOttw/hqdefault.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
